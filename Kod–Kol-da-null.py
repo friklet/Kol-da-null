@@ -60,3 +60,15 @@ predicted = [1.5, 2.5, 2.0]
 print(mse(real, predicted))
 # это проверка^^^^^ хочу домой
 #----------------------------------------
+
+def dotproduct(features, weights):
+    total = 0
+    for i in range(len(features)):
+        total += features[i] * weights[i]
+    return total
+
+# проверка и домой
+features = [2, 3, -1]
+weights = [4, -2, 5]
+
+print(dotproduct(features, weights))
