@@ -18,3 +18,12 @@ password = "Qwerty123!"
 print(check_password(password))
 
 #----------------------------------------
+
+def checksum(text):
+    total = 0
+    for char in text:
+        total += ord(char)
+    return total % 1000
+
+# плавелка 
+print(checksum("abc"))
