@@ -27,3 +27,19 @@ def checksum(text):
 
 # плавелка 
 print(checksum("abc"))
+
+#----------------------------------------
+
+def find_phishing(text, bad_words):
+    text_lower = text.lower()
+    count = 0
+    for word in bad_words:
+        count += text_lower.count(word.lower())
+    return count
+
+
+
+text = "Ваш аккаунт взломан, срочно обновите пароль"
+aaaaaaapastnost = ["взломан", "пароль", "срочно"]
+
+print(find_phishing(text, aaaaaaapastnost))
