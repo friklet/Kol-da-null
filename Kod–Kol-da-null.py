@@ -30,10 +30,10 @@ print(checksum("abc"))
 
 #----------------------------------------
 
-def find_phishing(text, bad_words):
+def find_phishing(text, aaaaaaapastnost):
     text_lower = text.lower()
     count = 0
-    for word in bad_words:
+    for word in aaaaaaapastnost:
         count += text_lower.count(word.lower())
     return count
 
