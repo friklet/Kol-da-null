@@ -1,3 +1,5 @@
+
+
 def check_password(password):
     score = 0
 
@@ -11,7 +13,8 @@ def check_password(password):
         score += 1
 
     return score
-
-# Проверяем именно этот пароль
+    
 password = "Qwerty123!"
-print("Баллов:", check_password(password))
+print(check_password(password))
+
+#----------------------------------------
