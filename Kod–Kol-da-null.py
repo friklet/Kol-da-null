@@ -43,3 +43,20 @@ text = "Ваш аккаунт взломан, срочно обновите па
 aaaaaaapastnost = ["взломан", "пароль", "срочно"]
 
 print(find_phishing(text, aaaaaaapastnost))
+
+#----------------------------------------
+
+def mse(real, predicted):
+    total = 0
+    for i in range(len(real)):
+        diff = real[i] - predicted[i]
+        total += diff * diff
+    return total / len(real)
+
+
+real = [1.0, 2.0, 3.0]
+predicted = [1.5, 2.5, 2.0]
+
+print(mse(real, predicted))
+# это проверка^^^^^ хочу домой
+#----------------------------------------
